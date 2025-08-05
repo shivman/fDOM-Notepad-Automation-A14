@@ -1,0 +1,4067 @@
+{
+  "app_name": "notepad",
+  "loaded": false,
+  "creation_timestamp": "2025-06-12T12:06:58.510857",
+  "navigation_tree": {},
+  "states": {
+    "root": {
+      "id": "root",
+      "parent": null,
+      "trigger_node": null,
+      "trigger_element": "initial_state",
+      "breadcrumb": "root",
+      "image": "I:\\TSAI\\2025\\EAG\\Session 14\\S14B\\apps\\notepad\\screenshots\\S001.png",
+      "creation_timestamp": "2025-06-12T12:07:19.028529",
+      "analysis_time": 0,
+      "total_elements": 26,
+      "nodes": {
+        "H0_1": {
+          "bbox": [
+            0,
+            1011,
+            7,
+            1040
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "status": "pending"
+        },
+        "H1_1": {
+          "bbox": [
+            8,
+            42,
+            52,
+            69
+          ],
+          "g_icon_name": "File",
+          "g_brief": "Opens the file menu with document operations",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H1",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H1_2": {
+          "bbox": [
+            61,
+            44,
+            101,
+            70
+          ],
+          "g_icon_name": "Edit",
+          "g_brief": "Opens the edit menu",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H1",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H1_3": {
+          "bbox": [
+            112,
+            44,
+            157,
+            72
+          ],
+          "g_icon_name": "View",
+          "g_brief": "Opens the view menu",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H1",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H2_1": {
+          "bbox": [
+            11,
+            7,
+            49,
+            40
+          ],
+          "g_icon_name": "List icon",
+          "g_brief": "Represents a document or file",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H2",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H2_2": {
+          "bbox": [
+            52,
+            8,
+            115,
+            40
+          ],
+          "g_icon_name": "Untitled",
+          "g_brief": "Name of the current file",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "text",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H2",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H3_1": {
+          "bbox": [
+            18,
+            1012,
+            100,
+            1038
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H3",
+          "status": "pending"
+        },
+        "H3_2": {
+          "bbox": [
+            96,
+            1009,
+            313,
+            1039
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H3",
+          "status": "pending"
+        },
+        "H3_3": {
+          "bbox": [
+            312,
+            1014,
+            377,
+            1040
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H3",
+          "status": "pending"
+        },
+        "H4_1": {
+          "bbox": [
+            259,
+            12,
+            281,
+            36
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H4",
+          "status": "pending"
+        },
+        "H4_2": {
+          "bbox": [
+            301,
+            13,
+            327,
+            37
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H4",
+          "status": "pending"
+        },
+        "H5_1": {
+          "bbox": [
+            852,
+            42,
+            898,
+            68
+          ],
+          "g_icon_name": "H1",
+          "g_brief": "Dropdown to select a heading level",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H5",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H6_1": {
+          "bbox": [
+            852,
+            43,
+            1084,
+            70
+          ],
+          "g_icon_name": "H1",
+          "g_brief": "Dropdown to select a heading level",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H6",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H7_1": {
+          "bbox": [
+            961,
+            38,
+            990,
+            72
+          ],
+          "g_icon_name": "B",
+          "g_brief": "Toggles bold text formatting",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H7",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H7_2": {
+          "bbox": [
+            992,
+            38,
+            1022,
+            72
+          ],
+          "g_icon_name": "I",
+          "g_brief": "Toggles italic text formatting",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H7",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H7_3": {
+          "bbox": [
+            1023,
+            38,
+            1056,
+            72
+          ],
+          "g_icon_name": "Link Icon",
+          "g_brief": "Inserts or edits a hyperlink",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H7",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H7_4": {
+          "bbox": [
+            1056,
+            38,
+            1083,
+            72
+          ],
+          "g_icon_name": "Aa",
+          "g_brief": "Formats the item in a specific text type",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H7",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H8_1": {
+          "bbox": [
+            1555,
+            1014,
+            1594,
+            1042
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H8",
+          "status": "pending"
+        },
+        "H9_1": {
+          "bbox": [
+            1616,
+            1010,
+            1785,
+            1040
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H9",
+          "status": "pending"
+        },
+        "H9_2": {
+          "bbox": [
+            1791,
+            1014,
+            1836,
+            1042
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H9",
+          "status": "pending"
+        },
+        "H10_1": {
+          "bbox": [
+            1789,
+            40,
+            1850,
+            67
+          ],
+          "g_icon_name": "Color Palette",
+          "g_brief": "Allows to change the color",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H10",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H10_2": {
+          "bbox": [
+            1858,
+            39,
+            1886,
+            70
+          ],
+          "g_icon_name": "Person Icon",
+          "g_brief": "Opens user account settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H10",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H10_3": {
+          "bbox": [
+            1891,
+            39,
+            1922,
+            70
+          ],
+          "g_icon_name": "Gear Icon",
+          "g_brief": "Opens application settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H10",
+          "status": "pending",
+          "autocaptioning": "done"
+        },
+        "H11_1": {
+          "bbox": [
+            1793,
+            7,
+            1830,
+            36
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H11",
+          "status": "pending"
+        },
+        "H11_2": {
+          "bbox": [
+            1840,
+            7,
+            1875,
+            36
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H11",
+          "status": "pending"
+        },
+        "H11_3": {
+          "bbox": [
+            1886,
+            7,
+            1918,
+            37
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H11",
+          "status": "pending"
+        }
+      }
+    },
+    "root_file": {
+      "id": "root_file",
+      "parent": "root",
+      "trigger_node": "root::H1_1",
+      "trigger_element": "File",
+      "breadcrumb": "root>file",
+      "image": "I:\\TSAI\\2025\\EAG\\Session 14\\S14B\\apps\\notepad\\screenshots\\diffs\\root_to_processing_via_root__H1_1.png",
+      "creation_timestamp": "2025-06-12T12:13:45.548062",
+      "analysis_time": 11.265095949172974,
+      "total_elements": 12,
+      "nodes": {
+        "H0_1": {
+          "bbox": [
+            24,
+            206,
+            230,
+            238
+          ],
+          "g_icon_name": "Recent >",
+          "g_brief": "Opens the recent files or documents (expandable)",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\H0_1_None_Recent___root_file.png",
+          "autocaptioning": "done"
+        },
+        "V0_1": {
+          "bbox": [
+            22,
+            83,
+            230,
+            108
+          ],
+          "g_icon_name": "New tab",
+          "g_brief": "Opens a new browser tab",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V0_1_None_New_tab_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V0_2": {
+          "bbox": [
+            22,
+            108,
+            230,
+            140
+          ],
+          "g_icon_name": "New window",
+          "g_brief": "Opens a new browser window",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V0_2_None_New_window_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V0_3": {
+          "bbox": [
+            22,
+            140,
+            230,
+            175
+          ],
+          "g_icon_name": "New Markdown tab",
+          "g_brief": "Opens a new Markdown tab",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V0_3_None_New_Markdown_tab_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V0_4": {
+          "bbox": [
+            22,
+            175,
+            230,
+            207
+          ],
+          "g_icon_name": "Open",
+          "g_brief": "Opens a file",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V0_4_None_Open_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V1_1": {
+          "bbox": [
+            22,
+            240,
+            230,
+            273
+          ],
+          "g_icon_name": "Save",
+          "g_brief": "Saves the current file",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V1_1_None_Save_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V1_2": {
+          "bbox": [
+            22,
+            272,
+            230,
+            307
+          ],
+          "g_icon_name": "Save as",
+          "g_brief": "Saves the current file with a new name or location",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V1_2_None_Save_as_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V1_3": {
+          "bbox": [
+            22,
+            306,
+            230,
+            339
+          ],
+          "g_icon_name": "Save all",
+          "g_brief": "Saves all open files",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V1_3_None_Save_all_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V1_4": {
+          "bbox": [
+            22,
+            340,
+            230,
+            375
+          ],
+          "g_icon_name": "Page setup",
+          "g_brief": "Opens the page setup dialog",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V1_4_None_Page_setup_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V1_5": {
+          "bbox": [
+            22,
+            374,
+            230,
+            409
+          ],
+          "g_icon_name": "Print",
+          "g_brief": "Prints the current file",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V1_5_None_Print_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V1_6": {
+          "bbox": [
+            22,
+            408,
+            230,
+            444
+          ],
+          "g_icon_name": "Close tab",
+          "g_brief": "Closes the current tab",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V1_6_None_Close_tab_root_file.png",
+          "autocaptioning": "done"
+        },
+        "V1_7": {
+          "bbox": [
+            22,
+            446,
+            230,
+            469
+          ],
+          "g_icon_name": "Close window",
+          "g_brief": "Closes the current window",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\File\\V1_7_None_Close_window_root_file.png",
+          "autocaptioning": "done"
+        }
+      },
+      "exit_strategies": {
+        "root": {
+          "method": "click_coordinates",
+          "coordinates": [
+            175,
+            35
+          ],
+          "learned_from": "automatic_discovery",
+          "success_rate": 1.0,
+          "last_used": 1754408954.8121164,
+          "discovery_method": "safe_area_click"
+        }
+      }
+    },
+    "root_edit": {
+      "id": "root_edit",
+      "parent": "root",
+      "trigger_node": "root::H1_2",
+      "trigger_element": "Edit",
+      "breadcrumb": "root>edit",
+      "image": "C:\\Report\\AI-Innovation\\scratches\\TSAI\\EAGV1\\session14\\S14B\\apps\\notepad\\screenshots\\diffs\\root_to_processing_via_root__H1_2.png",
+      "creation_timestamp": "2025-08-05T20:44:37.265886",
+      "analysis_time": 24.029922246932983,
+      "total_elements": 15,
+      "nodes": {
+        "V0_1": {
+          "bbox": [
+            58,
+            72,
+            290,
+            110
+          ],
+          "g_icon_name": "Undo",
+          "g_brief": "Reverses the last action performed",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Edit\\V0_1_None_Undo_root_edit.png",
+          "autocaptioning": "done"
+        },
+        "V0_2": {
+          "bbox": [
+            59,
+            110,
+            289,
+            146
+          ],
+          "g_icon_name": "Cut",
+          "g_brief": "Removes the selected item and places it on the clipboard",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Edit\\V0_2_None_Cut_root_edit.png",
+          "autocaptioning": "done"
+        },
+        "V0_5": {
+          "bbox": [
+            59,
+            212,
+            289,
+            245
+          ],
+          "g_icon_name": "Delete",
+          "g_brief": "Removes the selected item",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Edit\\V0_5_None_Delete_root_edit.png",
+          "autocaptioning": "done"
+        },
+        "V0_15": {
+          "bbox": [
+            60,
+            550,
+            288,
+            587
+          ],
+          "g_icon_name": "Font",
+          "g_brief": "Opens the font settings dialog",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Edit\\V0_15_None_Font_root_edit.png",
+          "autocaptioning": "done"
+        }
+      },
+      "exit_strategies": {
+        "root": {
+          "method": "click_coordinates",
+          "coordinates": [
+            75,
+            35
+          ],
+          "learned_from": "automatic_discovery",
+          "success_rate": 1.0,
+          "last_used": 1754406896.866693,
+          "discovery_method": "safe_area_click"
+        },
+        "root_file": {
+          "method": "click_coordinates",
+          "coordinates": [
+            375,
+            35
+          ],
+          "learned_from": "automatic_discovery",
+          "success_rate": 1.0,
+          "last_used": 1754407764.0170226,
+          "discovery_method": "safe_area_click"
+        }
+      }
+    },
+    "root_view": {
+      "id": "root_view",
+      "parent": "root",
+      "trigger_node": "root::H1_3",
+      "trigger_element": "View",
+      "breadcrumb": "root>view",
+      "image": "C:\\Report\\AI-Innovation\\scratches\\TSAI\\EAGV1\\session14\\S14B\\apps\\notepad\\screenshots\\diffs\\root_to_processing_via_root__H1_3.png",
+      "creation_timestamp": "2025-08-05T20:45:27.618853",
+      "analysis_time": 20.46671152114868,
+      "total_elements": 4,
+      "nodes": {
+        "H0_1": {
+          "bbox": [
+            152,
+            77,
+            335,
+            108
+          ],
+          "g_icon_name": "Zoom >",
+          "g_brief": "Opens a zoom level selection menu (expandable)",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\View\\H0_1_None_Zoom___root_view.png",
+          "autocaptioning": "done"
+        },
+        "H1_1": {
+          "bbox": [
+            153,
+            174,
+            335,
+            203
+          ],
+          "g_icon_name": "Markdown >",
+          "g_brief": "Opens a markdown related options menu (expandable)",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H1",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\View\\H1_1_None_Markdown___root_view.png",
+          "autocaptioning": "done"
+        },
+        "V0_1": {
+          "bbox": [
+            113,
+            107,
+            339,
+            140
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\View\\V0_1_None_unanalyzed_root_view.png"
+        },
+        "V0_2": {
+          "bbox": [
+            114,
+            139,
+            339,
+            173
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\View\\V0_2_None_unanalyzed_root_view.png"
+        }
+      },
+      "exit_strategies": {
+        "root": {
+          "method": "click_coordinates",
+          "coordinates": [
+            75,
+            35
+          ],
+          "learned_from": "automatic_discovery",
+          "success_rate": 1.0,
+          "last_used": 1754406940.3006692,
+          "discovery_method": "safe_area_click"
+        }
+      }
+    },
+    "root_h1": {
+      "id": "root_h1",
+      "parent": "root",
+      "trigger_node": "root::H5_1",
+      "trigger_element": "H1",
+      "breadcrumb": "root>h1",
+      "image": "C:\\Report\\AI-Innovation\\scratches\\TSAI\\EAGV1\\session14\\S14B\\apps\\notepad\\screenshots\\diffs\\root_to_processing_via_root__H5_1.png",
+      "creation_timestamp": "2025-08-05T20:46:58.206632",
+      "analysis_time": 26.08289337158203,
+      "total_elements": 7,
+      "nodes": {
+        "H0_1": {
+          "bbox": [
+            804,
+            93,
+            866,
+            118
+          ],
+          "g_icon_name": "Title",
+          "g_brief": "Sets the style to Title",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\H1\\H0_1_None_Title_root_h1.png",
+          "autocaptioning": "done"
+        },
+        "V0_1": {
+          "bbox": [
+            785,
+            134,
+            961,
+            190
+          ],
+          "g_icon_name": "Subtitle",
+          "g_brief": "Sets the style to Subtitle",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\H1\\V0_1_None_Subtitle_root_h1.png",
+          "autocaptioning": "done"
+        },
+        "V0_2": {
+          "bbox": [
+            785,
+            189,
+            960,
+            245
+          ],
+          "g_icon_name": "Heading",
+          "g_brief": "Sets the style to Heading",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\H1\\V0_2_None_Heading_root_h1.png",
+          "autocaptioning": "done"
+        },
+        "V0_3": {
+          "bbox": [
+            786,
+            248,
+            958,
+            299
+          ],
+          "g_icon_name": "Subheading",
+          "g_brief": "Sets the style to Subheading",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\H1\\V0_3_None_Subheading_root_h1.png",
+          "autocaptioning": "done"
+        },
+        "V0_4": {
+          "bbox": [
+            787,
+            301,
+            962,
+            354
+          ],
+          "g_icon_name": "Section",
+          "g_brief": "Sets the style to Section",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\H1\\V0_4_None_Section_root_h1.png",
+          "autocaptioning": "done"
+        },
+        "V0_5": {
+          "bbox": [
+            787,
+            360,
+            963,
+            405
+          ],
+          "g_icon_name": "Subsection",
+          "g_brief": "Sets the style to Subsection",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\H1\\V0_5_None_Subsection_root_h1.png",
+          "autocaptioning": "done"
+        },
+        "V0_6": {
+          "bbox": [
+            785,
+            412,
+            964,
+            455
+          ],
+          "g_icon_name": "Body",
+          "g_brief": "Sets the style to Body",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\H1\\V0_6_None_Body_root_h1.png",
+          "autocaptioning": "done"
+        }
+      },
+      "exit_strategies": {
+        "root": {
+          "method": "click_coordinates",
+          "coordinates": [
+            75,
+            35
+          ],
+          "learned_from": "automatic_discovery",
+          "success_rate": 1.0,
+          "last_used": 1754407048.16122,
+          "discovery_method": "safe_area_click"
+        }
+      }
+    },
+    "root_link_icon": {
+      "id": "root_link_icon",
+      "parent": "root",
+      "trigger_node": "root::H7_3",
+      "trigger_element": "Link Icon",
+      "breadcrumb": "root>link>icon",
+      "image": "C:\\Report\\AI-Innovation\\scratches\\TSAI\\EAGV1\\session14\\S14B\\apps\\notepad\\screenshots\\diffs\\root_to_processing_via_root__H7_3.png",
+      "creation_timestamp": "2025-08-05T20:49:26.537006",
+      "analysis_time": 30.331786155700684,
+      "total_elements": 32,
+      "nodes": {
+        "H1_1": {
+          "bbox": [
+            9,
+            6,
+            49,
+            40
+          ],
+          "g_icon_name": "Stacked boxes",
+          "g_brief": "Unknown function",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H1_1_None_Stacked_boxes_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "H2_1": {
+          "bbox": [
+            23,
+            1136,
+            97,
+            1161
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H2",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H2_1_None_unanalyzed_root_link_icon.png"
+        },
+        "H2_2": {
+          "bbox": [
+            96,
+            1136,
+            182,
+            1159
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H2",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H2_2_None_unanalyzed_root_link_icon.png"
+        },
+        "H5_1": {
+          "bbox": [
+            313,
+            1134,
+            402,
+            1161
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H5",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H5_1_None_unanalyzed_root_link_icon.png"
+        },
+        "H6_1": {
+          "bbox": [
+            823,
+            591,
+            1111,
+            627
+          ],
+          "g_icon_name": "Link to an existing webpage",
+          "g_brief": "Input field for entering a URL",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H6",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H6_1_None_Link_to_an_existing_webpage_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "H7_1": {
+          "bbox": [
+            824,
+            492,
+            906,
+            519
+          ],
+          "g_icon_name": "Display text",
+          "g_brief": "Input field to set a display text",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H7",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H7_1_None_Display_text_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "H8_1": {
+          "bbox": [
+            824,
+            563,
+            884,
+            590
+          ],
+          "g_icon_name": "Address",
+          "g_brief": "Sets address",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H8",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H8_1_None_Address_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "H9_1": {
+          "bbox": [
+            826,
+            672,
+            964,
+            707
+          ],
+          "g_icon_name": "Insert",
+          "g_brief": "Inserts content",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H9",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H9_1_None_Insert_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "H9_2": {
+          "bbox": [
+            971,
+            671,
+            1110,
+            708
+          ],
+          "g_icon_name": "Cancel",
+          "g_brief": "Cancels the action",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H9",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H9_2_None_Cancel_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "H10_4": {
+          "bbox": [
+            984,
+            42,
+            1084,
+            69
+          ],
+          "g_icon_name": "I",
+          "g_brief": "Button to italicize selected text",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H10",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H10_4_None_I_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "H11_2": {
+          "bbox": [
+            1056,
+            39,
+            1086,
+            72
+          ],
+          "g_icon_name": "Ab",
+          "g_brief": "Button to change font",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H11",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H11_2_None_Ab_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "H12_1": {
+          "bbox": [
+            1547,
+            1131,
+            1617,
+            1160
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H12",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H12_1_None_unanalyzed_root_link_icon.png"
+        },
+        "H12_2": {
+          "bbox": [
+            1612,
+            1130,
+            1751,
+            1162
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H12",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H12_2_None_unanalyzed_root_link_icon.png"
+        },
+        "H13_1": {
+          "bbox": [
+            1791,
+            1134,
+            1839,
+            1161
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H13",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H13_1_None_unanalyzed_root_link_icon.png"
+        },
+        "H14_1": {
+          "bbox": [
+            1795,
+            7,
+            1835,
+            36
+          ],
+          "g_icon_name": "Minus",
+          "g_brief": "Decrease size or value",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H14",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H14_1_None_Minus_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "H14_2": {
+          "bbox": [
+            1844,
+            8,
+            1869,
+            36
+          ],
+          "g_icon_name": "Document Icon",
+          "g_brief": "Unknown function",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H14",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\H14_2_None_Document_Icon_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "V0_1": {
+          "bbox": [
+            821,
+            434,
+            1114,
+            503
+          ],
+          "g_icon_name": "Link",
+          "g_brief": "Input field for entering a URL",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\V0_1_None_Link_root_link_icon.png",
+          "autocaptioning": "done"
+        },
+        "V0_2": {
+          "bbox": [
+            823,
+            519,
+            1112,
+            556
+          ],
+          "g_icon_name": "Text for the link (optional)",
+          "g_brief": "Input field to set a display text",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Link_Icon\\V0_2_None_Text_for_the_link_optional_root_link_icon.png",
+          "autocaptioning": "done"
+        }
+      }
+    },
+    "root_color_palette": {
+      "id": "root_color_palette",
+      "parent": "root",
+      "trigger_node": "root::H10_1",
+      "trigger_element": "Color Palette",
+      "breadcrumb": "root>color>palette",
+      "image": "C:\\Report\\AI-Innovation\\scratches\\TSAI\\EAGV1\\session14\\S14B\\apps\\notepad\\screenshots\\diffs\\root_to_processing_via_root__H10_1.png",
+      "creation_timestamp": "2025-08-05T20:52:48.354577",
+      "analysis_time": 73.8007562160492,
+      "total_elements": 11,
+      "nodes": {
+        "H0_1": {
+          "bbox": [
+            1709,
+            88,
+            1748,
+            104
+          ],
+          "g_icon_name": "Write",
+          "g_brief": "Starts a new writing process or document",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Color_Palette\\H0_1_None_Write_root_color_palette.png",
+          "autocaptioning": "done"
+        },
+        "H0_2": {
+          "bbox": [
+            1754,
+            88,
+            1785,
+            104
+          ],
+          "g_icon_name": "New",
+          "g_brief": "Creates a new file or document",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Color_Palette\\H0_2_None_New_root_color_palette.png",
+          "autocaptioning": "done"
+        },
+        "H1_1": {
+          "bbox": [
+            1872,
+            90,
+            1913,
+            106
+          ],
+          "g_icon_name": "Ctrl+Q",
+          "g_brief": "Keyboard shortcut, likely for a quick action",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Color_Palette\\H1_1_None_Ctrl+Q_root_color_palette.png",
+          "autocaptioning": "done"
+        }
+      },
+      "exit_strategies": {
+        "root": {
+          "method": "click_coordinates",
+          "coordinates": [
+            1892,
+            98
+          ],
+          "learned_from": "automatic_discovery",
+          "success_rate": 1.0,
+          "last_used": 1754407384.4475043,
+          "discovery_method": "safe_area_click"
+        }
+      }
+    },
+    "root_person_icon": {
+      "id": "root_person_icon",
+      "parent": "root",
+      "trigger_node": "root::H10_2",
+      "trigger_element": "Person Icon",
+      "breadcrumb": "root>person>icon",
+      "image": "I:\\TSAI\\2025\\EAG\\Session 14\\S14B\\apps\\notepad\\screenshots\\diffs\\root_to_processing_via_root__H10_2.png",
+      "creation_timestamp": "2025-06-12T12:23:27.168073",
+      "analysis_time": 19.031795978546143,
+      "total_elements": 12,
+      "nodes": {
+        "H0_1": {
+          "bbox": [
+            749,
+            257,
+            790,
+            275
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\H0_1_None_unanalyzed_root_person_icon.png"
+        },
+        "H1_1": {
+          "bbox": [
+            758,
+            491,
+            800,
+            533
+          ],
+          "g_icon_name": "Microsoft Logo",
+          "g_brief": "Represents a logged in Microsoft account",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\H1_1_None_Microsoft_Logo_root_person_icon.png",
+          "autocaptioning": "done"
+        },
+        "H2_1": {
+          "bbox": [
+            762,
+            350,
+            871,
+            368
+          ],
+          "g_icon_name": "Use this account",
+          "g_brief": "Selects the current Microsoft account for login",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H2",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\H2_1_None_Use_this_account_root_person_icon.png",
+          "autocaptioning": "done"
+        },
+        "H3_1": {
+          "bbox": [
+            762,
+            459,
+            914,
+            476
+          ],
+          "g_icon_name": "Use a different account",
+          "g_brief": "Allows logging in using a different Microsoft account",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H3",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\H3_1_None_Use_a_different_account_root_person_icon.png",
+          "autocaptioning": "done"
+        },
+        "H4_1": {
+          "bbox": [
+            965,
+            707,
+            1173,
+            742
+          ],
+          "g_icon_name": "Continue",
+          "g_brief": "Proceeds to the next step of the login process",
+          "g_enabled": false,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H4",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\H4_1_None_Continue_root_person_icon.png",
+          "autocaptioning": "done"
+        },
+        "H5_1": {
+          "bbox": [
+            1159,
+            253,
+            1187,
+            280
+          ],
+          "g_icon_name": "X",
+          "g_brief": "Closes the login window or dialog",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H5",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\H5_1_None_X_root_person_icon.png",
+          "autocaptioning": "done"
+        },
+        "V0_1": {
+          "bbox": [
+            745,
+            270,
+            1198,
+            371
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\V0_1_None_unanalyzed_root_person_icon.png"
+        },
+        "V0_2": {
+          "bbox": [
+            740,
+            372,
+            1194,
+            436
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\V0_2_None_unanalyzed_root_person_icon.png"
+        },
+        "V1_1": {
+          "bbox": [
+            805,
+            490,
+            924,
+            512
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\V1_1_None_unanalyzed_root_person_icon.png"
+        },
+        "V1_2": {
+          "bbox": [
+            806,
+            514,
+            949,
+            531
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\V1_2_None_unanalyzed_root_person_icon.png"
+        },
+        "V2_1": {
+          "bbox": [
+            806,
+            557,
+            960,
+            574
+          ],
+          "g_icon_name": "Work or school account",
+          "g_brief": "Indicates a login using a work or school-managed Microsoft account",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V2",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\V2_1_None_Work_or_school_account_root_person_icon.png",
+          "autocaptioning": "done"
+        },
+        "V2_2": {
+          "bbox": [
+            805,
+            576,
+            997,
+            593
+          ],
+          "g_icon_name": "Assigned by your organization",
+          "g_brief": "Indicates that the current account is managed by an organization",
+          "g_enabled": false,
+          "g_interactive": false,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V2",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Person_Icon\\V2_2_None_Assigned_by_your_organization_root_person_icon.png",
+          "autocaptioning": "done"
+        }
+      }
+    },
+    "root_i": {
+      "id": "root_i",
+      "parent": "root",
+      "trigger_node": "root::H7_2",
+      "trigger_element": "I",
+      "breadcrumb": "root>i",
+      "image": "C:\\Report\\AI-Innovation\\scratches\\TSAI\\EAGV1\\session14\\S14B\\apps\\notepad\\screenshots\\diffs\\root_to_processing_via_root__H7_2.png",
+      "creation_timestamp": "2025-08-05T20:48:36.738143",
+      "analysis_time": 16.31137776374817,
+      "total_elements": 2,
+      "nodes": {
+        "H0_1": {
+          "bbox": [
+            0,
+            569,
+            12,
+            729
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\I\\H0_1_None_unanalyzed_root_i.png"
+        },
+        "H1_1": {
+          "bbox": [
+            0,
+            717,
+            8,
+            729
+          ],
+          "g_icon_name": "Black Rectangle",
+          "g_brief": "Unknown function, possibly a placeholder icon",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\I\\H1_1_None_Black_Rectangle_root_i.png",
+          "autocaptioning": "done"
+        }
+      },
+      "exit_strategies": {
+        "root": {
+          "method": "click_coordinates",
+          "coordinates": [
+            75,
+            35
+          ],
+          "learned_from": "automatic_discovery",
+          "success_rate": 1.0,
+          "last_used": 1754407125.826889,
+          "discovery_method": "safe_area_click"
+        }
+      }
+    },
+    "root_gear_icon": {
+      "id": "root_gear_icon",
+      "parent": "root",
+      "trigger_node": "root::H10_3",
+      "trigger_element": "Gear Icon",
+      "breadcrumb": "root>gear>icon",
+      "image": "C:\\Report\\AI-Innovation\\scratches\\TSAI\\EAGV1\\session14\\S14B\\apps\\notepad\\screenshots\\diffs\\root_to_processing_via_root__H10_3.png",
+      "creation_timestamp": "2025-08-05T20:54:10.529002",
+      "analysis_time": 34.83370852470398,
+      "total_elements": 60,
+      "nodes": {
+        "H0_1": {
+          "bbox": [
+            8,
+            7,
+            41,
+            39
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H0_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H0_2": {
+          "bbox": [
+            44,
+            7,
+            145,
+            38
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H0_2_None_unanalyzed_root_gear_icon.png"
+        },
+        "H1_1": {
+          "bbox": [
+            52,
+            69,
+            209,
+            129
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H1_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H2_1": {
+          "bbox": [
+            53,
+            144,
+            138,
+            170
+          ],
+          "g_icon_name": "Appearance",
+          "g_brief": "Opens the appearance settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H2",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H2_1_None_Appearance_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H3_1": {
+          "bbox": [
+            53,
+            765,
+            112,
+            792
+          ],
+          "g_icon_name": "Spelling",
+          "g_brief": "Opens the spelling settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H3",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H3_1_None_Spelling_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H4_1": {
+          "bbox": [
+            53,
+            949,
+            132,
+            974
+          ],
+          "g_icon_name": "AI Features",
+          "g_brief": "Opens the AI features settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H4",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H4_1_None_AI_Features_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H5_1": {
+          "bbox": [
+            54,
+            254,
+            159,
+            281
+          ],
+          "g_icon_name": "Text Formatting",
+          "g_brief": "Opens the text formatting settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H5",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H5_1_None_Text_Formatting_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H6_1": {
+          "bbox": [
+            54,
+            510,
+            174,
+            535
+          ],
+          "g_icon_name": "Opening Notepad",
+          "g_brief": "Opens the settings for opening notepad",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H6",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H6_1_None_Opening_Notepad_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H7_1": {
+          "bbox": [
+            64,
+            997,
+            100,
+            1041
+          ],
+          "g_icon_name": "Document Icon",
+          "g_brief": "Opens the document settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H7",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H7_1_None_Document_Icon_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H8_1": {
+          "bbox": [
+            68,
+            451,
+            180,
+            483
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H8",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H8_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H9_1": {
+          "bbox": [
+            68,
+            707,
+            185,
+            736
+          ],
+          "g_icon_name": "Recent Files",
+          "g_brief": "Opens the recent files settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H9",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H9_1_None_Recent_Files_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H10_1": {
+          "bbox": [
+            69,
+            198,
+            97,
+            226
+          ],
+          "g_icon_name": "Globe Icon",
+          "g_brief": "Opens the app theme settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H10",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H10_1_None_Globe_Icon_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H10_2": {
+          "bbox": [
+            102,
+            193,
+            180,
+            217
+          ],
+          "g_icon_name": "App theme",
+          "g_brief": "Opens the app theme settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H10",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H10_2_None_App_theme_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H11_1": {
+          "bbox": [
+            69,
+            311,
+            141,
+            338
+          ],
+          "g_icon_name": "Aa Font",
+          "g_brief": "Opens the font settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H11",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H11_1_None_Aa_Font_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H12_1": {
+          "bbox": [
+            69,
+            892,
+            96,
+            919
+          ],
+          "g_icon_name": "Pen Icon",
+          "g_brief": "Opens the autocorrect settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H12",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H12_1_None_Pen_Icon_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H12_2": {
+          "bbox": [
+            101,
+            886,
+            186,
+            910
+          ],
+          "g_icon_name": "Autocorrect",
+          "g_brief": "Opens the autocorrect settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H12",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H12_2_None_Autocorrect_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H13_1": {
+          "bbox": [
+            69,
+            1002,
+            158,
+            1029
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H13",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H13_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H14_1": {
+          "bbox": [
+            71,
+            384,
+            96,
+            410
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H14",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H14_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H15_1": {
+          "bbox": [
+            71,
+            565,
+            96,
+            590
+          ],
+          "g_icon_name": "Picture Icon",
+          "g_brief": "Opens the opening files settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H15",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H15_1_None_Picture_Icon_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H15_2": {
+          "bbox": [
+            102,
+            558,
+            194,
+            582
+          ],
+          "g_icon_name": "Opening files",
+          "g_brief": "Opens the opening files settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H15",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H15_2_None_Opening_files_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H16_1": {
+          "bbox": [
+            71,
+            637,
+            243,
+            664
+          ],
+          "g_icon_name": "Document Icon",
+          "g_brief": "Opens the settings for when notepad starts",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H16",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H16_1_None_Document_Icon_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H17_1": {
+          "bbox": [
+            71,
+            819,
+            96,
+            844
+          ],
+          "g_icon_name": "ABC Icon",
+          "g_brief": "Opens the spell check settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H17",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H17_1_None_ABC_Icon_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H17_2": {
+          "bbox": [
+            101,
+            820,
+            182,
+            846
+          ],
+          "g_icon_name": "Spell check",
+          "g_brief": "Opens the spell check settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H17",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H17_2_None_Spell_check_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H18_1": {
+          "bbox": [
+            101,
+            375,
+            180,
+            402
+          ],
+          "g_icon_name": "Word wrap",
+          "g_brief": "Opens the word wrap settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H18",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H18_1_None_Word_wrap_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H19_1": {
+          "bbox": [
+            101,
+            903,
+            457,
+            929
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H19",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H19_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H20_1": {
+          "bbox": [
+            102,
+            210,
+            296,
+            236
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H20",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H20_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H21_1": {
+          "bbox": [
+            102,
+            577,
+            307,
+            601
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H21",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H21_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H22_1": {
+          "bbox": [
+            1386,
+            559,
+            1555,
+            596
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H22",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H22_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H23_1": {
+          "bbox": [
+            1427,
+            817,
+            1477,
+            854
+          ],
+          "g_icon_name": "Toggle On",
+          "g_brief": "Enables or disables a feature",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H23",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H23_1_None_Toggle_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H23_2": {
+          "bbox": [
+            1478,
+            817,
+            1511,
+            851
+          ],
+          "g_icon_name": "On",
+          "g_brief": "Indicates that the feature is enabled",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H23",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H23_2_None_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H23_3": {
+          "bbox": [
+            1523,
+            816,
+            1557,
+            850
+          ],
+          "g_icon_name": "Dropdown Icon",
+          "g_brief": "Dropdown menu for the feature",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H23",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H23_3_None_Dropdown_Icon_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H24_1": {
+          "bbox": [
+            1475,
+            453,
+            1523,
+            485
+          ],
+          "g_icon_name": "Toggle On",
+          "g_brief": "Enables or disables a feature",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H24",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H24_1_None_Toggle_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H24_2": {
+          "bbox": [
+            1529,
+            458,
+            1555,
+            479
+          ],
+          "g_icon_name": "On",
+          "g_brief": "Indicates that the feature is enabled",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H24",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H24_2_None_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H25_1": {
+          "bbox": [
+            1475,
+            1002,
+            1523,
+            1030
+          ],
+          "g_icon_name": "Toggle On",
+          "g_brief": "Enables or disables a feature",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H25",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H25_1_None_Toggle_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H25_2": {
+          "bbox": [
+            1527,
+            1005,
+            1557,
+            1028
+          ],
+          "g_icon_name": "On",
+          "g_brief": "Indicates that the feature is enabled",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H25",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H25_2_None_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H26_1": {
+          "bbox": [
+            1476,
+            707,
+            1523,
+            744
+          ],
+          "g_icon_name": "Toggle On",
+          "g_brief": "Enables or disables a feature",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H26",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H26_1_None_Toggle_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H26_2": {
+          "bbox": [
+            1532,
+            710,
+            1555,
+            733
+          ],
+          "g_icon_name": "On",
+          "g_brief": "Indicates that the feature is enabled",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H26",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H26_2_None_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H27_1": {
+          "bbox": [
+            1477,
+            892,
+            1523,
+            917
+          ],
+          "g_icon_name": "Toggle On",
+          "g_brief": "Enables or disables a feature",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H27",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H27_1_None_Toggle_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H27_2": {
+          "bbox": [
+            1529,
+            895,
+            1555,
+            918
+          ],
+          "g_icon_name": "On",
+          "g_brief": "Indicates that the feature is enabled",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H27",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H27_2_None_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H28_1": {
+          "bbox": [
+            1478,
+            382,
+            1524,
+            412
+          ],
+          "g_icon_name": "Toggle On",
+          "g_brief": "Enables or disables a feature",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H28",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H28_1_None_Toggle_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H28_2": {
+          "bbox": [
+            1526,
+            383,
+            1559,
+            414
+          ],
+          "g_icon_name": "On",
+          "g_brief": "Indicates that the feature is enabled",
+          "g_enabled": true,
+          "g_interactive": false,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H28",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H28_2_None_On_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "H29_1": {
+          "bbox": [
+            1525,
+            192,
+            1561,
+            239
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H29",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H29_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H30_1": {
+          "bbox": [
+            1527,
+            310,
+            1557,
+            340
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H30",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H30_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H31_1": {
+          "bbox": [
+            1618,
+            144,
+            1724,
+            172
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H31",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H31_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "H32_1": {
+          "bbox": [
+            1618,
+            332,
+            1870,
+            358
+          ],
+          "g_icon_name": "Third-Party Software Acknowledgments",
+          "g_brief": "Opens the third party software acknowledgements",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "H32",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\H32_1_None_Third-Party_Software_Acknowledgments_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "V0_1": {
+          "bbox": [
+            1618,
+            173,
+            1819,
+            197
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\V0_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "V0_2": {
+          "bbox": [
+            1619,
+            190,
+            1855,
+            215
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\V0_2_None_unanalyzed_root_gear_icon.png"
+        },
+        "V0_3": {
+          "bbox": [
+            1616,
+            231,
+            1833,
+            256
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\V0_3_None_unanalyzed_root_gear_icon.png"
+        },
+        "V0_4": {
+          "bbox": [
+            1618,
+            265,
+            1811,
+            291
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\V0_4_None_unanalyzed_root_gear_icon.png"
+        },
+        "V0_5": {
+          "bbox": [
+            1618,
+            300,
+            1799,
+            325
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\V0_5_None_unanalyzed_root_gear_icon.png"
+        },
+        "V1_1": {
+          "bbox": [
+            1620,
+            374,
+            1744,
+            411
+          ],
+          "g_icon_name": "Send feedback",
+          "g_brief": "Opens the send feedback settings",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\V1_1_None_Send_feedback_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "V1_2": {
+          "bbox": [
+            1619,
+            422,
+            1744,
+            458
+          ],
+          "g_icon_name": "Help",
+          "g_brief": "Opens the help menu",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "text",
+          "explore": true,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "V1",
+          "interactivity": {
+            "click_result": null,
+            "type": "menu"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\V1_2_None_Help_root_gear_icon.png",
+          "autocaptioning": "done"
+        },
+        "HL0_1": {
+          "bbox": [
+            431,
+            67,
+            1378,
+            263
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "HL0",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\HL0_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "HL1_1": {
+          "bbox": [
+            115,
+            357,
+            1062,
+            432
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "HL1",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\HL1_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "HL2_1": {
+          "bbox": [
+            399,
+            431,
+            1347,
+            500
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "HL2",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\HL2_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "HL3_1": {
+          "bbox": [
+            557,
+            614,
+            1505,
+            688
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "HL3",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\HL3_1_None_unanalyzed_root_gear_icon.png"
+        },
+        "HL4_1": {
+          "bbox": [
+            178,
+            681,
+            1125,
+            877
+          ],
+          "g_icon_name": "unanalyzed",
+          "g_brief": "Not analyzed by Gemini",
+          "g_enabled": true,
+          "g_interactive": true,
+          "g_type": "icon",
+          "explore": false,
+          "m_id": null,
+          "y_id": null,
+          "o_id": null,
+          "type": "icon",
+          "source": "unknown",
+          "group": "HL4",
+          "interactivity": {
+            "click_result": null,
+            "type": "unknown"
+          },
+          "status": "pending",
+          "crop_path": "crops\\Gear_Icon\\HL4_1_None_unanalyzed_root_gear_icon.png"
+        }
+      }
+    }
+  },
+  "edges": [
+    {
+      "from": "root",
+      "to": "root_file",
+      "action": "click:H1_1",
+      "element_name": "File",
+      "navigation": "root → root_file",
+      "timestamp": "2025-06-12T12:13:45.551061"
+    },
+    {
+      "from": "root",
+      "to": "root_edit",
+      "action": "click:H1_2",
+      "element_name": "Edit",
+      "navigation": "root → root_edit",
+      "timestamp": "2025-06-12T12:14:57.244290"
+    },
+    {
+      "from": "root",
+      "to": "root_view",
+      "action": "click:H1_3",
+      "element_name": "View",
+      "navigation": "root → root_view",
+      "timestamp": "2025-06-12T12:16:17.176202"
+    },
+    {
+      "from": "root",
+      "to": "root_h1",
+      "action": "click:H5_1",
+      "element_name": "H1",
+      "navigation": "root → root_h1",
+      "timestamp": "2025-06-12T12:17:41.537041"
+    },
+    {
+      "from": "root",
+      "to": "root_h1",
+      "action": "click:H6_1",
+      "element_name": "H1",
+      "navigation": "root → root_h1",
+      "timestamp": "2025-06-12T12:18:15.735850"
+    },
+    {
+      "from": "root",
+      "to": "root_link_icon",
+      "action": "click:H7_3",
+      "element_name": "Link Icon",
+      "navigation": "root → root_link_icon",
+      "timestamp": "2025-06-12T12:19:40.664930"
+    },
+    {
+      "from": "root",
+      "to": "root_color_palette",
+      "action": "click:H10_1",
+      "element_name": "Color Palette",
+      "navigation": "root → root_color_palette",
+      "timestamp": "2025-06-12T12:22:17.984365"
+    },
+    {
+      "from": "root",
+      "to": "root_person_icon",
+      "action": "click:H10_2",
+      "element_name": "Person Icon",
+      "navigation": "root → root_person_icon",
+      "timestamp": "2025-06-12T12:23:27.173125"
+    },
+    {
+      "from": "root",
+      "to": "root_edit",
+      "action": "click:H1_2",
+      "element_name": "Edit",
+      "navigation": "root → root_edit",
+      "timestamp": "2025-08-05T20:44:37.278409"
+    },
+    {
+      "from": "root",
+      "to": "root_view",
+      "action": "click:H1_3",
+      "element_name": "View",
+      "navigation": "root → root_view",
+      "timestamp": "2025-08-05T20:45:27.620851"
+    },
+    {
+      "from": "root",
+      "to": "root_h1",
+      "action": "click:H5_1",
+      "element_name": "H1",
+      "navigation": "root → root_h1",
+      "timestamp": "2025-08-05T20:46:58.206632"
+    },
+    {
+      "from": "root",
+      "to": "root_i",
+      "action": "click:H7_2",
+      "element_name": "I",
+      "navigation": "root → root_i",
+      "timestamp": "2025-08-05T20:48:36.739150"
+    },
+    {
+      "from": "root",
+      "to": "root_link_icon",
+      "action": "click:H7_3",
+      "element_name": "Link Icon",
+      "navigation": "root → root_link_icon",
+      "timestamp": "2025-08-05T20:49:26.562997"
+    },
+    {
+      "from": "root",
+      "to": "root_color_palette",
+      "action": "click:H10_1",
+      "element_name": "Color Palette",
+      "navigation": "root → root_color_palette",
+      "timestamp": "2025-08-05T20:52:48.365094"
+    },
+    {
+      "from": "root",
+      "to": "root_gear_icon",
+      "action": "click:H10_3",
+      "element_name": "Gear Icon",
+      "navigation": "root → root_gear_icon",
+      "timestamp": "2025-08-05T20:54:10.536994"
+    }
+  ],
+  "last_updated": "2025-08-05T21:25:46.255904",
+  "total_states": 10,
+  "exploration_stats": {
+    "pending_nodes": 144,
+    "explored_nodes": 0,
+    "non_interactive_nodes": 1,
+    "total_nodes": 145
+  }
+}
